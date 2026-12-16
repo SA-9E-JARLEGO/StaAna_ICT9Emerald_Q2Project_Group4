@@ -1,0 +1,164 @@
+
+:root {
+    --blue: #164B75;
+    --dark-blue: #123D59;
+    --light-blue: #EAF3F9;
+    --text: #263746;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', Arial, sans-serif;
+    color: var(--text);
+    background: #fff;
+}
+
+.navbar {
+    background-color: var(--blue);
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.navbar-brand img {
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+}
+
+.navbar .nav-link {
+    color: white;
+    margin-left: 10px;
+}
+
+.navbar .nav-link:hover {
+    color: #B9D8ED;
+}
+
+.hero, .page-hero {
+    background: var(--light-blue);
+    padding: 70px 0;
+}
+
+.hero h1, .page-hero h1, h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--blue);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.12;
+}
+
+.page-hero h1 {
+    font-size: clamp(36px, 5vw, 48px);
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.hero-image, .content-image {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.section-pad {
+    padding: 65px 0;
+}
+
+.btn-school {
+    background: var(--blue);
+    color: white;
+    border: 1px solid var(--blue);
+    padding: 10px 22px;
+}
+
+.btn-school:hover {
+    background: var(--dark-blue);
+    color: white;
+}
+
+.btn-outline-school {
+    color: var(--blue);
+    border: 1px solid var(--blue);
+}
+
+.btn-outline-school:hover {
+    background: var(--blue);
+    color: white;
+}
+
+.card, .form-panel, .member-card {
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(18, 61, 89, .10);
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3, .member-card h3 {
+    color: var(--blue);
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.form-panel {
+    background: white;
+    padding: 30px;
+}
+
+.form-panel h2 {
+    font-size: 25px;
+    margin: 12px 0 20px;
+}
+
+.form-control, .form-select {
+    padding: 10px;
+}
+
+.member-card {
+    height: 100%;
+    padding: 25px;
+    background: var(--light-blue);
+}
+
+.table thead {
+    background: var(--blue);
+    color: white;
+}
+
+footer {
+    background: var(--blue);
+    color: white;
+    padding: 24px 0;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+    .hero, .page-hero {
+        padding: 45px 0;
+    }
+
+    .hero-image, .content-image {
+        height: 280px;
+    }
+
+    .section-pad {
+        padding: 45px 0;
+    }
+}
